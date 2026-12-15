@@ -3,7 +3,7 @@
 
 package:
   name: r-dipsaus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 547e8376ca28cbbc16e9f5e21b3ae151261049a85a71a805ed9be30ffd2d03a0
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
